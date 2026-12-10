@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minho112.github.io/autoiqno/sitemap.xml
